@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glaze Kitchen</title>
+<meta name="description" content="Mix a pottery glaze recipe by weight, see its chemistry as a unity formula and preview how it might look on a tile.">
+<meta property="og:title" content="Glaze Kitchen">
+<meta property="og:description" content="Mix a pottery glaze recipe by weight, see its chemistry as a unity formula and preview how it might look on a tile.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/glaze-kitchen/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/glaze-kitchen/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F6E6B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main><div class="top"><section class="hero"><h1>Glaze Kitchen</h1><canvas id="tile" role="img" aria-label="Preview tile"></canvas><div class="verdict"><div><strong id="v"></strong><p id="why"></p></div><div class="seg" id="atm"><button aria-pressed="true">Oxidation</button><button aria-pressed="false">Reduction</button></div></div></section>
+<section class="rec"><h2>Recipe</h2><div class="pre" id="pre"></div><div id="mats"></div><h2 style="margin-top:22px">Color, added on top</h2><div id="cols"></div></section></div>
+<div class="chem"><section><h2>Unity formula</h2><div class="umf" id="umf"></div><p id="ratio" style="margin-top:14px"></p></section>
+<section><h2>Where it sits</h2><canvas id="stull" role="img" aria-label="Silica and alumina chart"></canvas><p>Alumina goes across, silica goes up. The dot is your recipe.</p></section>
+<section id="ps"><h2>Weigh-out sheet</h2><div class="batch"><label for="bg">Dry batch</label><input id="bg" type="number" min="50" step="50" value="1000"> grams</div><ul id="sheet"></ul><button class="go" id="pr">Print this sheet</button></section></div>
+<aside class="safe"><p>This is a planning model for cone 9 to 10. Real results depend on clay, thickness, kiln and cooling, so fire a test tile first. Wear a respirator when mixing dry materials, and have any glaze meant for food lab-tested before use.</p></aside></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
